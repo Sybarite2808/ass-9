@@ -1,0 +1,11 @@
+{
+  "users": [
+    { "id": 1, "username": "bicky", "password": "secret" },
+    { "id": 2, "username": "student", "password": "1234" }
+  ],
+  "todos": [
+    { "id": 1, "title": "Learn JSON Server", "completed": false, "userId": 1 },
+    { "id": 2, "title": "Set up Axios instance", "completed": true, "userId": 1 },
+    { "id": 3, "title": "Render my todos", "completed": false, "userId": 2 }
+  ]
+}
